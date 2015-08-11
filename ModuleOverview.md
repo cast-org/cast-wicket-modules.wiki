@@ -1,5 +1,7 @@
 This diagram shows the dependencies between the various modules and selected dependencies on third-party libraries.
 
+[[images/cwm-modules.png]]
+
 ![http://cast-wicket-modules.googlecode.com/svn/wiki/images/cwm-modules.png](http://cast-wicket-modules.googlecode.com/svn/wiki/images/cwm-modules.png)
 
 The blue boxes are CAST modules that are not included in this project.
