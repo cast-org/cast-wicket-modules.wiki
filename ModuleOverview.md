@@ -1,8 +1,8 @@
 This diagram shows the dependencies between the various modules and selected dependencies on third-party libraries.
 
-[[images/cwm-modules.png]]
+[test[images/cwm-modules.png]]
 
-![http://cast-wicket-modules.googlecode.com/svn/wiki/images/cwm-modules.png](http://cast-wicket-modules.googlecode.com/svn/wiki/images/cwm-modules.png)
+![test](http://foo.bar/)
 
 The blue boxes are CAST modules that are not included in this project.
   * ISI and its Example Application are part of the [UDL Curriculum Toolkit](http://code.google.com/p/udl-curriculum-toolkit), which makes use of all of these modules in a complete webapp.
