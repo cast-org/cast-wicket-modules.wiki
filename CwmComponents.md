@@ -1,5 +1,7 @@
 # Introduction #
 
+> Needs documentation update
+
 This module includes a set of packages that contains or enhances several Wicket Components.
 
 # Details #
