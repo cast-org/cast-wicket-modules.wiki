@@ -1,5 +1,7 @@
 # Introduction #
 
+> Needs documentation update
+
 This module includes several packages which define Application setup and initialization, administration pages, data classes, behaviours, criteria builders, custom Wicket components, data initializers,  data validators and data service classes.  This module includes a database structure useful in particular for educational web applications.
 
 # Dependencies #
