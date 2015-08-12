@@ -2,9 +2,9 @@
 
 This module Includes the database classes and wicket components necessary for basic tagging functionality including:
 
-> defining taggable objects (can be any database-persisted classes)
-> displaying current tags for an object and controls to change them
-> displaying tag lists and clouds, showing frequency
+* defining taggable objects (can be any database-persisted classes)
+* displaying current tags for an object and controls to change them
+* displaying tag lists and clouds, showing frequency
 
 # Dependencies #
   * [cwm-data](CwmData)
