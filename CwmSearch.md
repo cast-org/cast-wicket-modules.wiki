@@ -1,10 +1,10 @@
 # Introduction #
 
-Extends [CwmDb](cwm-db) to include methods for invoking Hibernate Search across your database.
+Extends [cwm-db](CwmDb) to include methods for invoking Hibernate Search across your database.
 
 # Dependencies #
 
-  * [CwmDb](cwm-db)
+  * [cwm-db](CwmDb)
   * Hibernate Search
   
 # Details #

@@ -2,7 +2,7 @@
 
 Provides a bridge between a Hibernate-managed database and Wicket.
 
-This is a fork of the no-longer-maintained [https://github.com/n8han/Databinder-for-Wicket/](Databinder) package.
+This is a fork of the no-longer-maintained [Databinder](https://github.com/n8han/Databinder-for-Wicket/) package.
 
 # Details #
 
@@ -12,7 +12,7 @@ Provides `LoadableDetachableModel`s for Hibernate objects (`HibernateObjectModel
 
   * Open-Session-In-View pattern for associating a Hibernate session to each request.
   * Authorization based on a database-stored list of users
-  * A generic DataForm component for editing database objects
+  * A generic `DataForm` component for editing database objects
   * An `IDataProvider` for database query results
   * Guice-injectable IModelProvider that allows classes to work both in a database-connected environment and standalone (eg for unit tests)
 

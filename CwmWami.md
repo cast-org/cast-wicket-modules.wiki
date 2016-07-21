@@ -6,4 +6,4 @@ less worthwhile trying to support this.
 
 # Summary #
 
-Wraps the [https://code.google.com/archive/p/wami-recorder/](Wami audio recorder) as a wicket component.
+Wraps the [Wami audio recorder](https://code.google.com/archive/p/wami-recorder/) as a wicket component.
