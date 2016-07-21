@@ -2,6 +2,8 @@ This diagram shows the dependencies between the various modules and selected dep
 
 ![Block diagram of the CWM modules and their dependencies](images/cwm-modules.png)
 
+> Note: diagram needs update for Wicket-7 branch.
+
 The orange boxes are the modules that are included in this project.  From the bottom up:
   * [cwm-base](CwmBase): lightweight dependency containing basic interfaces, Guice dependency injection setup, and some unit testing infrastructure.
   * [cwm-components](CwmComponents): miscellaneous useful wicket components.
