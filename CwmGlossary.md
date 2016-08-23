@@ -6,6 +6,7 @@ The Glossary can be queried, listed, etc. There is also a Glossary transformer w
 
 # Dependencies #
   * [cwm-xml](CwmXml)
+  * [cwm-base](CwmBase)
 
 # Details #
 

@@ -2,6 +2,11 @@
 
 Cwm-base holds definitions that are widely needed by other modules.
 
+# Dependencies #
+
+This module defines some widely-needed dependencies, such as Wicket itself,
+Guice dependency injection, logging and unit testing libraries.
+
 # Details #
 
 This module contains:

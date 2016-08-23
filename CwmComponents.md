@@ -4,9 +4,7 @@ This module includes a selection of generally-useful Wicket extension objects wi
 
 # Dependencies #
 
-  * Wicket
-  * WicketStuff
-  * Lombok
+As few as possible; not even CWM-base.
 
 # Details #
 

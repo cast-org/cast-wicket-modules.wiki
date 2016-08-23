@@ -8,6 +8,10 @@ This module Includes the database classes and wicket components necessary for ba
 
 # Dependencies #
   * [cwm-data](CwmData)
+  * [cwm-db](CwmDb)
+  * [cwm-drawtool](CwmDrawtool)
+  * [cwm-components](CwmComponents)
+  * [cwm-base](CwmBase)
 
 # Details #
 

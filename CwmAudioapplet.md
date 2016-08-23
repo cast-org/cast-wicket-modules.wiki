@@ -1,7 +1,7 @@
 # Deprecated #
 
-**This module is deprecated and no longer included in wicket-7 branch.**
-Java applets have had various security problems and are no longer widely supported.
+> **This module is deprecated and no longer included in wicket-7 branch.**
+> Java applets have had various security problems and are no longer widely supported.
 
 # Introduction #
 

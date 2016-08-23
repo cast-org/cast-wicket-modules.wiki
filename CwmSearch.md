@@ -5,6 +5,7 @@ Extends [cwm-db](CwmDb) to include methods for invoking Hibernate Search across 
 # Dependencies #
 
   * [cwm-db](CwmDb)
+  * [cwm-base](CwmBase)
   * Hibernate Search
   
 # Details #

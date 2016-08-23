@@ -2,6 +2,13 @@
 
 The cwm-xml module allows applications to read XML files and use them, or pieces of them, as sources for content to be displayed on pages - or for other purposes.  Currently it only supports DTBook XML, but it is built so that we can add other schemas as necessary.
 
+# Dependencies #
+
+  * [cwm-base](CwmBase)
+  * Xerxes
+  * Xalan
+  * xml-resolver
+
 # Details #
 
 `XmlService` is the entry point for most operations.  It maintains references to all known XML files and transformations, manages the cache, and keeps some configuration information.

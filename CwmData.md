@@ -7,11 +7,8 @@ This module defines an application structure and a database schema that we have 
   * [cwm-drawtool](http://code.google.com/p/cwm-drawtool)
   * [cwm-components](CwmComponents)
   * [cwm-db](CwmDB)
-  * Logback
-  * Databinder
   * Hibernate
   * PostgreSQL
-  * Lombok
   * Apache Sanselan
   * EHCache
   * Wicketstuff TinyMCE
