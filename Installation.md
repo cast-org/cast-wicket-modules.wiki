@@ -15,7 +15,7 @@ that you will use:
 ```XML
   <dependency>
     <groupId>org.cast.cwm</groupId>
-    <artifactId>cwm-audioapplet</artifactId>
+    <artifactId>cwm-components</artifactId>
     <version>${cwm.version}</version>
   </dependency>
 ```
@@ -24,7 +24,7 @@ Either define the `${cwm.version}` variable in your POM
 or replace the contents of the `<version>` element above 
 with the appropriate stable version number:
 
-  * For Wicket 6, use CWM version 3.3
-  * For Wicket 7, use CWM version 4.0 (to be released)
+  * For Wicket 6.x, use CWM version 3.3
+  * For Wicket 7.x, use CWM version 4.0 (to be released)
 
 
